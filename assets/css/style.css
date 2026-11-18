@@ -1340,8 +1340,20 @@ img {
   transition: transform 0.4s ease;
 }
 
+.photo-album-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
 .photo-album-card:hover .photo-album-cover svg {
   transform: scale(1.15);
+}
+
+.photo-album-card:hover .photo-album-cover img {
+  transform: scale(1.05);
 }
 
 .photo-album-body {
